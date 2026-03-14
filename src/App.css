@@ -1,0 +1,55 @@
+/* Global Reset & Body */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6; /* Gray-100 equivalent */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Dashboard Layout [cite: 29-30] */
+.dashboard-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Two-column layout [cite: 30] */
+.content-grid {
+  display: flex;
+  gap: 24px;
+  flex-direction: row; /* Desktop default */
+  align-items: flex-start;
+}
+
+/* Responsive Stacking [cite: 32] */
+@media (max-width: 768px) {
+  .content-grid {
+    flex-direction: column;
+  }
+}
+
+.viewer-column {
+  flex: 1;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  min-height: 500px;
+}
+
+.sidebar-column {
+  width: 300px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+@media (max-width: 768px) {
+  .sidebar-column {
+    width: 100%; /* Full width on small screens */
+  }
+}
